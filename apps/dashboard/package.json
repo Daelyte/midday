@@ -43,7 +43,7 @@
     "@uidotdev/usehooks": "^2.4.1",
     "@upstash/ratelimit": "^2.0.4",
     "@zip.js/zip.js": "2.7.52",
-    "ai": "3.4.9",
+    "ai": "5.0.52",
     "change-case": "^5.4.4",
     "date-fns": "^4.1.0",
     "dub": "^0.38.1",
